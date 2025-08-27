@@ -1,0 +1,6 @@
+data/*.zip
+data/ml-100k/
+data/build/
+data/queries.out
+.vscode/
+.DS_Store

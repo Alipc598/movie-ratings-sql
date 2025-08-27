@@ -1,9 +1,9 @@
-﻿-- ddl. simple+norm.
+-- ddl. simple+norm.
 
 -- users
 CREATE TABLE IF NOT EXISTS app_user (
   u_id SERIAL PRIMARY KEY,
-  name TEXT NOT NULL -- demo only
+  name TEXT NOT NULL
 );
 
 -- movies
@@ -35,7 +35,7 @@ CREATE TABLE IF NOT EXISTS rating (
   PRIMARY KEY (u_id, m_id)
 );
 
--- idx (cheap wins)
+-- idx
 CREATE INDEX IF NOT EXISTS idx_rating_movie ON rating(m_id);
 CREATE INDEX IF NOT EXISTS idx_rating_user  ON rating(u_id);
 CREATE INDEX IF NOT EXISTS idx_movie_year   ON movie(year);
